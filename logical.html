@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MCQ Quiz</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(#330e4d, #294f8b);
+      margin: 0;
+      padding: 20px;
+    }
+    .quiz-container {
+      max-width: 800px;
+      margin: auto;
+      background-color: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+    h2 {
+      text-align: center;
+    }
+    .question {
+      margin-bottom: 20px;
+    }
+    .question label {
+      margin-left: 10px;
+      font-size: 18px;
+    }
+    .question input {
+      margin-right: 10px;
+    }
+    .question span {
+      margin-left: 10px;
+      font-size: 20px;
+    }
+    .submit-btn {
+      width: 100%;
+      padding: 10px;
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      font-size: 18px;
+      cursor: pointer;
+    }
+    .result {
+      display: none;
+      margin-top: 20px;
+      text-align: center;
+      font-size: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="quiz-container">
+    <h2>MCQ Quiz</h2>
+    <form id="quizForm">
+      <div class="question">
+        <p>1. Find the next number in the series: 2, 6, 12, 20, 30, ?</p>
+        <input type="radio" name="q1" value="A"> A) 40<br>
+        <input type="radio" name="q1" value="B"> B) 42<br>
+        <input type="radio" name="q1" value="C"> C) 38<br>
+        <input type="radio" name="q1" value="D"> D) 44<br>
+        <span class="result-sign"></span>
+      </div>
+      <div class="question">
+        <p>2. If in a certain code, "MANGO" is written as "NZOHQ", how is "APPLE" written in that code?</p>
+        <input type="radio" name="q2" value="A"> A) BQQMF<br>
+        <input type="radio" name="q2" value="B"> B) BQQNF<br>
+        <input type="radio" name="q2" value="C"> C) BOQMF<br>
+        <input type="radio" name="q2" value="D"> D) BQQLF<br>
+        <span class="result-sign"></span>
+      </div>
+      <div class="question">
+        <p>3. A is B’s brother, C is B’s mother, D is C’s father. How is D related to A?</p>
+        <input type="radio" name="q3" value="A"> A) Grandfather<br>
+        <input type="radio" name="q3" value="B"> B) Uncle<br>
+        <input type="radio" name="q3" value="C"> C) Father<br>
+        <input type="radio" name="q3" value="D"> D) Brother<br>
+        <span class="result-sign"></span>
+      </div>
+      <div class="question">
+        <p>4. Which word does not belong with the others?</p>
+        <input type="radio" name="q4" value="A"> A) Inch<br>
+        <input type="radio" name="q4" value="B"> B) Kilogram<br>
+        <input type="radio" name="q4" value="C"> C) Centimeter<br>
+        <input type="radio" name="q4" value="D"> D) Meter<br>
+        <span class="result-sign"></span>
+      </div>
+      <div class="question">
+        <p>5. If PARK is coded as 5394, SHIRT is coded as 17698, then what is the code for TRIP?</p>
+        <input type="radio" name="q5" value="A"> A) 6895<br>
+        <input type="radio" name="q5" value="B"> B) 6893<br>
+        <input type="radio" name="q5" value="C"> C) 6894<br>
+        <input type="radio" name="q5" value="D"> D) 6985<br>
+        <span class="result-sign"></span>
+      </div>
+      <div class="question">
+        <p>6. Pointing to a photograph, a man said, “I have no brothers and sisters, but that man's father is my father's son.” Who is in the photograph?</p>
+        <input type="radio" name="q6" value="A"> A) His son<br>
+        <input type="radio" name="q6" value="B"> B) His father<br>
+        <input type="radio" name="q6" value="C"> C) Himself<br>
+        <input type="radio" name="q6" value="D"> D) His nephew<br>
+        <span class="result-sign"></span>
+      </div>
+      <div class="question">
+        <p>7. Complete the series: A, C, F, J, O, ?</p>
+        <input type="radio" name="q7" value="A"> A) U<br>
+        <input type="radio" name="q7" value="B"> B) T<br>
+        <input type="radio" name="q7" value="C"> C) V<br>
+        <input type="radio" name="q7" value="D"> D) W<br>
+        <span class="result-sign"></span>
+      </div>
+      <div class="question">
+        <p>8. Statements: All apples are fruits. All fruits are sweet. Conclusion: I. All apples are sweet. II. Some fruits are apples.</p>
+        <input type="radio" name="q8" value="A"> A) Only I follows<br>
+        <input type="radio" name="q8" value="B"> B) Only II follows<br>
+        <input type="radio" name="q8" value="C"> C) Both I and II follow<br>
+        <input type="radio" name="q8" value="D"> D) Neither I nor II follows<br>
+        <span class="result-sign"></span>
+      </div>
+      <div class="question">
+        <p>9.  In a certain code language, "BOOK" is written as "CPPL". How will "PEN" be written in that code?</p>
+        <input type="radio" name="q9" value="A"> A) QFO<br>
+        <input type="radio" name="q9" value="B"> B) QFM<br>
+        <input type="radio" name="q9" value="C"> C) QEO<br>
+        <input type="radio" name="q9" value="D"> D) OFM<br>
+        <span class="result-sign"></span>
+      </div>
+      <div class="question">
+        <p>10. Ramesh is taller than Suresh but shorter than Mahesh. Suresh is taller than Dinesh. Who is the shortest?</p>
+        <input type="radio" name="q10" value="A"> A) Ramesh<br>
+        <input type="radio" name="q10" value="B"> B) Suresh<br>
+        <input type="radio" name="q10" value="C"> C) Mahesh<br>
+        <input type="radio" name="q10" value="D"> D) Dinesh<br>
+        <span class="result-sign"></span>
+      </div>
+
+      <button type="button" class="submit-btn" onclick="submitQuiz()">Submit</button>
+    </form>
+    <div class="result" id="finalResult"></div>
+  </div>
+
+  <script>
+    const correctAnswers = {
+      q1: 'B',
+      q2: 'A',
+      q3: 'A',
+      q4: 'B',
+      q5: 'A',
+      q6: 'A',
+      q7: 'A',
+      q8: 'C',
+      q9: 'B',
+      q10: 'D'
+    };
+
+    function submitQuiz() {
+      let score = 0;
+      let totalQuestions = Object.keys(correctAnswers).length;
+
+      for (let i = 1; i <= totalQuestions; i++) {
+        const selectedAnswer = document.querySelector(`input[name="q${i}"]:checked`);
+        const resultSpan = document.querySelector(`.question:nth-child(${i}) .result-sign`);
+
+        if (selectedAnswer) {
+          if (selectedAnswer.value === correctAnswers[`q${i}`]) {
+            score++;
+            resultSpan.textContent = "✔"; // Green check mark for correct
+            resultSpan.style.color = "green";
+          } else {
+            resultSpan.textContent = "✖"; // Red cross for incorrect
+            resultSpan.style.color = "red";
+          }
+        } else {
+          resultSpan.textContent = ""; // No selection, no mark
+        }
+      }
+
+      const finalResult = document.getElementById('finalResult');
+      finalResult.style.display = 'block';
+      finalResult.innerHTML = `You got ${score} out of ${totalQuestions} correct.`;
+    }
+  </script>
+
+</body>
+</html>

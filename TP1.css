@@ -1,0 +1,177 @@
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+    color: #715988;
+}
+
+/* Header Styling */
+header {
+    background-color: #271B2C;
+    padding: 20px 0;
+    color: white;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.navbar .logo {
+    font-size: 24px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+}
+
+.navbar .logo-img {
+    width: 40px;
+    height: 40px;
+    margin-right: 10px;
+}
+
+.navbar nav ul {
+    list-style: none;
+    display: flex;
+}
+
+.navbar nav ul li {
+    margin-left: 20px;
+}
+
+.navbar nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+/* Hero Section */
+.hero {
+    background-color: #441752;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero h1 {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.hero .cta-button {
+    padding: 15px 30px;
+    background-color: #fff;
+    color: #A888B5;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 18px;
+    transition: background-color 0.3s;
+}
+
+.hero .cta-button:hover {
+    background-color: #8174A0;
+}
+
+/* Inspiring Quote Section */
+.quote {
+
+    padding: 40px 20px;
+    text-align: center;
+    font-size: 35px;
+    font-style: italic;
+    color: #6A4E87;
+}
+
+.quote blockquote {
+    margin: 0;
+}
+
+/* Categories Section */
+.categories {
+    background: linear-gradient(#fff,#441752);
+    padding: 50px 20px;
+}
+
+.categories h2 {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 30px;
+    color: black;
+}
+
+.category-cards {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.category-card {
+    background-color: #A888B5;
+    color: white;
+    max-width:100%;
+    width: 400px;    
+    padding: 0px;
+    margin: 10px;
+    text-align: center;
+    border-radius: 8px;
+    transition: transform 0.3s;
+}
+
+.category-card:hover {
+    transform: scale(1.05);
+}
+
+.category-card h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.category-card p {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.category-card .cta-button {
+    padding: 10px 20px;
+    background-color: #fff;
+    color: #8174A0;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* Footer Styling */
+.footer{
+    color: white;
+    text-align: center;
+    background: #441752;
+}
+.footer-container
+{
+    
+    padding: 0 20px;
+    color: white;
+    text-align: center;
+    background: #441752;
+}
+
+footer p {
+    font-size: 16px;
+}
+
+footer span {
+    color: #E91E63;
+}

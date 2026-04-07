@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    /* Basic styling for the page */
+    body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        .navbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding : 10px 20px;
+            color:#f1f1f1;
+            background: #441752;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+        }
+
+        .logo img {
+            width: 40px;
+            margin-right: 10px;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+        }
+
+        nav ul li {
+            margin-right: 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+        }
+
+        /* User icon styles */
+        .user-menu {
+            position: relative;
+            display: inline-block;
+        }
+
+        .user-icon {
+            width: 40px;
+            height: 40px;
+            background-color: #555;
+            color: white;
+            border-radius: 50%;
+            font-size: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+        }
+
+        /* Dropdown menu styling */
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            top: 50px;
+            right: 0;
+            background-color: #f1f1f1;
+            min-width: 200px;
+            max-height: 300px;
+            overflow-y: auto;
+            box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+            z-index: 10;
+            border-radius: 5px;
+            transition: opacity 0.3s ease-out;
+        }
+
+        .dropdown-content a {
+            color: black;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+        }
+
+        .dropdown-content a:hover {
+            background-color: #ddd;
+        }
+
+        .user-menu.active .dropdown-content {
+            display: block;
+            opacity: 1;
+        }
+
+        /* Contact section */
+
+         .contact{
+            /* background-color: #441752; */
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            height: fit-content;
+        }
+
+        .contact .heading{
+            align-items: center;
+            justify-content: center;
+            margin-left: 42%;
+            font-size: 40px;
+            border-bottom: 1rem #555;
+        }
+
+        /* .contact form{
+            align-items: center;
+            
+        } */
+        .contact{
+            min-height: auto;
+            padding-bottom: 7rem ;
+            margin-top: 24px;
+        }
+
+        .contact form{
+            max-width: 60rem;
+            margin:0 auto;
+            text-align: center;
+        }
+
+        .contact form .input-box{
+           position: relative;
+           display: flex;
+           justify-content: space-between;
+        }
+
+        .contact form .input-box .input-field{
+           position:relative;
+           width:39%;
+           margin: .4rem 0;
+        }
+
+        .contact form .input-box .input-field input,
+        .contact form .textarea-field textarea{
+            width: 80%;
+            height: 10%;
+            padding:1.5rem;
+            font-size: 16px;
+            color:;
+            background: transparent;
+            border-radius: .6rem;
+            border: .1.9rem solid #49243E;
+        }
+
+        .btn-box button{
+            padding: 10px;
+            padding-left: 50px;
+            padding-right: 50px;
+            margin-top: 20px;
+            border: transparent;
+            /* box-shadow:  0 0.5rem 0.5rem ; */
+            border-radius: 5rem  ;
+            background: linear-gradient(#daa694,#d4a99b,#e1bbae) ;
+            color: #441752;
+            font-size: 20px;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+         /* Footer Section */
+         footer {
+            background-color: #441752;
+            color: white;
+            padding: 10px;
+            text-align: center;
+        }
+        @media (max-width: 1200px) {
+            .category-cards {
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .category-cards {
+                flex-direction: column; /* Stack the cards on smaller screens */
+                align-items: center;
+            }
+
+            .category-card {
+                width: 80%; /* Adjust the card width on small screens */
+            }
+        }
+
+</style>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="navbar">
+            <div class="logo">
+                <img src="logo.png" alt="MCQ Quiz Logo">
+                 MCA-CET Quiz
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="Timepass2.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- User icon and dropdown menu -->
+            <div class="user-menu" id="userMenu">
+                <div class="user-icon">U</div>
+                <div class="dropdown-content">
+                    <a href="log.html">Logout</a>
+                    <!-- Add more links as needed -->
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- contact Section -->
+
+    <section class="contact" id="contact">
+        <h2 class="heading">Contact <span>me!</span></h2>
+
+        <form action="https://formsubmit.co/shreyahedau7@gmail.com" method="post">
+            <input type="hidden" name="_next" value="http://127.0.0.1:5500/contact.html?param1=value&param2=value">
+            <div class="input-box">
+                <div class="input-field">
+                    <input type="text" id="name"  name="Name" placeholder="Full Name">
+                    <span class="focus"></span>
+                </div>
+
+                <div class="input-field">
+                    <input type="text" id="email" name="Email" placeholder="Email Address">
+                    <span class="focus"></span>
+                </div>
+            </div>
+
+            <div class="input-box">
+                <div class="input-field">
+                    <input type="tel" id="telno" required
+                    pattern="[0-9]{10}"
+                    name="mobile no" placeholder="Phone no(1234567890)">
+                    <span class="focus"></span>
+                </div>
+
+                <div class="input-field">
+                    <input type="text" id="emailsub" name="Email Subject" placeholder="Email Subject">
+                    <span class="focus"></span>
+                </div>
+            </div>
+
+            <div class="textarea-field">
+                <textarea type="text" id="message" value="message"  name="Message" cols="30" rows="10"  placeholder="Your message" required></textarea>
+                <span class="focus"></span>
+            </div>
+
+            <div class="btn-box">
+                <button type="submit" class="btn">Submit</button>
+            </div>
+        </form>
+        <!-- <script src="https://smtpjs.com/v3/smtp.js"></script>
+        <script>
+            function sendEmail(){
+                  Email.send({
+                  SecureToken:"16c90436-6828-4e53-b068-6bf960063275 ",
+                  To : 'shreyahedau7@gmail.com',
+                  From : document.getElementById("email").value,
+                  Subject :document.getElementById("emailsub").value,
+                  Body : "Name: " +document.getElementById("name").value
+                  +"<br> Mobile no: "+document.getElementById("number").value
+                  +"<br> Email: "+document.getElementById("email").value
+                  +"<br> Message : "+document.getElementById("message").value
+            }).then(
+  message => alert("Message sent succesfully")
+);
+}
+        </script> -->
+        </section>
+        <footer class="footer">
+            <div class="container mx-auto text-center">
+             <p>
+              © 2023 MCA-CET Quiz. All rights reserved.
+             </p>
+            </div>
+           </footer>
+    
+</body>
+</html>
